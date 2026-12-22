@@ -1,9 +1,9 @@
-"""Print one seriously upgraded breakfast built on a single egg."""
+"""One line: a single egg, seriously upgraded."""
 
 LINE = (
-    "Fry one egg sunny-side up in a spoonful of chili crisp, spoon the "
-    "red oil over the white, and land it on toast so the runny yolk and "
-    "the crunch do all the work."
+    "Fry the egg in chilli crisp until the edges lace, spoon the hot oil "
+    "over the jammy yolk, and finish with a squeeze of lime - breakfast "
+    "with crunch, glow and a little swagger."
 )
 
 
